@@ -104,7 +104,7 @@ def head(title, desc, url):
 <header class="top"><a class="brand" href="https://perceptrix.kr/">퍼셉트릭스</a><a href="/">지난 브리핑</a></header>
 """
 
-FOOT = """<footer>매일 아침 AI 브리핑 · 퍼셉트릭스 Perceptrix · <a href="https://perceptrix.kr/">perceptrix.kr</a><br>
+FOOT = """<footer>매일 아침 7시에 전하는 최신 AI 뉴스 · 퍼셉트릭스 Perceptrix · <a href="https://perceptrix.kr/">perceptrix.kr</a><br>
 뉴스는 공식 발표와 언론 보도를 바탕으로 요약했으며, 자세한 내용은 각 출처를 확인해 주세요.</footer>
 </div>
 </body>
@@ -113,8 +113,8 @@ FOOT = """<footer>매일 아침 AI 브리핑 · 퍼셉트릭스 Perceptrix · <a
 
 SUB = """<section class="sub" aria-labelledby="sub-h">
 <h2 id="sub-h">매일 아침 받아보기</h2>
-<p>평일 아침, 실리콘밸리와 국내 AI 소식 그리고 바로 써먹는 활용 팁을 카카오톡으로 보내 드립니다.</p>
-<a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a><p class="note" style="margin:12px 0 0">오픈채팅방에 들어오시면 평일 아침마다 브리핑이 도착합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
+<p>매일 아침 7시, 실리콘밸리와 국내 최신 AI 뉴스 그리고 바로 써먹는 활용 팁을 카카오톡으로 보내 드립니다.</p>
+<a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a><p class="note" style="margin:12px 0 0">오픈채팅방에 들어오시면 매일 아침 7시에 브리핑이 도착합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
 </section>
 """
 
@@ -164,7 +164,7 @@ def build_day(data, prev_d, next_d):
 
 def build_index(all_data):
     title = "아침 AI 브리핑 | 퍼셉트릭스"
-    desc = "매일 아침 실리콘밸리·국내 AI 소식과 바로 써먹는 활용 팁"
+    desc = "매일 아침 7시에 전하는 최신 AI 뉴스"
     out = [head(title, desc, f"{SITE}/")]
     out.append('<main>\n<section class="mast"><p class="kicker">☕ 퍼셉트릭스</p><h1>아침 AI 브리핑</h1>'
                f'<p class="count">{esc(desc)}</p></section>')
@@ -182,11 +182,11 @@ def build_index(all_data):
 
 def build_subscribe():
     title = "아침 AI 브리핑 구독 | 퍼셉트릭스"
-    desc = "평일 아침 AI 소식과 활용 팁을 카카오톡 오픈채팅방으로 받아 보세요."
+    desc = "매일 아침 7시에 전하는 최신 AI 뉴스를 카카오톡 오픈채팅방으로 받아 보세요."
     out = [head(title, desc, f"{SITE}/subscribe/")]
     out.append('''<main>
 <section class="mast"><p class="kicker">☕ 아침 AI 브리핑</p><h1>카카오톡으로 매일 받기</h1>
-<p class="count">평일 아침, 실리콘밸리와 국내 AI 소식 그리고 바로 써먹는 활용 팁을 카카오톡 오픈채팅방으로 보내 드립니다. 구독료는 없고, 이름이나 전화번호를 따로 받지 않습니다.</p></section>
+<p class="count">매일 아침 7시, 실리콘밸리와 국내 최신 AI 뉴스 그리고 바로 써먹는 활용 팁을 카카오톡 오픈채팅방으로 보내 드립니다. 구독료는 없고, 이름이나 전화번호를 따로 받지 않습니다.</p></section>
 <section class="sub" aria-labelledby="sub-h"><h2 id="sub-h">오픈채팅방 들어가기</h2>
 <p>아래 버튼을 누르면 카카오톡 오픈채팅방으로 이동합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
 <a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a></section>
