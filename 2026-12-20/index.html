@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>아침 AI 브리핑 | 12월 20일(일)</title>
+<meta name="description" content="ChatGPT, 이제 &#x27;보면서&#x27; 대화한다 · 앤트로픽, &#x27;AI 만드는 연구&#x27; 돕기 제한 · MS 애저에 메타 AI 모델 3종">
+<link rel="canonical" href="https://briefing.perceptrix.kr/2026-12-20/">
+<meta name="theme-color" content="#F6F9FD">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="퍼셉트릭스 Perceptrix">
+<meta property="og:title" content="아침 AI 브리핑 | 12월 20일(일)">
+<meta property="og:description" content="ChatGPT, 이제 &#x27;보면서&#x27; 대화한다 · 앤트로픽, &#x27;AI 만드는 연구&#x27; 돕기 제한 · MS 애저에 메타 AI 모델 3종">
+<meta property="og:url" content="https://briefing.perceptrix.kr/2026-12-20/">
+<meta property="og:image" content="https://perceptrix.kr/assets/og-image.png">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="https://perceptrix.kr/assets/favicon-64.png?v=2" type="image/png" sizes="64x64">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.css">
+<style>
+:root{--bg:#F6F9FD;--ink:#1E2A4A;--sub:#55627F;--line:#DCE4F0;--card:#fff;--blue:#2B5C93;--tint:#EAF2FB;--coral:#FF9E7A;--coralbg:#FFF1EA}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;word-break:keep-all}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:14px}
+.top a{color:var(--sub);text-decoration:none}
+.top .brand{color:var(--ink);font-weight:700;letter-spacing:-.01em}
+.mast{padding:28px 0 26px;border-bottom:2px solid var(--ink)}
+.mast .kicker{font-size:15px;color:var(--sub);margin:0 0 6px}
+.mast h1{font-size:40px;line-height:1.2;margin:0;letter-spacing:-.03em;font-weight:800}
+.mast .count{margin:12px 0 0;color:var(--sub);font-size:15px}
+.toc{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:6px}
+.toc a{display:flex;gap:10px;text-decoration:none;color:var(--ink);font-size:16px;line-height:1.5}
+.toc a:hover span:last-child{text-decoration:underline}
+.toc .n{color:var(--blue);font-weight:700;min-width:1.3em;flex:none}
+.toc a span:last-child{min-width:0;overflow-wrap:anywhere}
+h2{font-size:15px;color:var(--sub);font-weight:700;margin:44px 0 6px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.item{padding:22px 0 24px;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+.item h3{display:flex;gap:10px;font-size:21px;line-height:1.45;margin:0 0 10px;letter-spacing:-.02em}
+.item h3 .n{color:var(--blue);flex:none}
+.item ul{margin:0;padding-left:1.15em}
+.item li{margin:3px 0}
+.so{margin:14px 0 0;padding:12px 14px;background:var(--tint);border-radius:10px;font-weight:600}
+.src{margin:10px 0 0;font-size:14px;color:var(--sub)}
+.tips{margin:40px 0 0;padding:24px 22px;background:var(--coralbg);border-radius:16px}
+.tips h2{margin:0 0 4px;border:0;padding:0;color:var(--ink);font-size:20px}
+.tips .note{margin:0 0 14px;font-size:14px;color:var(--sub)}
+.tip{padding:14px 0;border-top:1px solid #F6D6C6}
+.tip b{display:block;font-size:17px;margin-bottom:2px}
+.tip p{margin:0}
+.sub{margin:40px 0 0;padding:24px 22px;border:2px solid var(--ink);border-radius:16px}
+.sub h2{margin:0 0 6px;border:0;padding:0;color:var(--ink);font-size:20px}
+.sub p{margin:0 0 14px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:10px}
+.btn:focus-visible,.toc a:focus-visible,.top a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.form{display:grid;gap:14px;margin:24px 0 0}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input[type=text],.form input[type=tel]{font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.form input:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.form .agree{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--sub)}
+.form button{font:inherit;font-weight:700;border:0;cursor:pointer}
+.hp{position:absolute;left:-9999px}
+.msg{margin:6px 0 0;font-weight:600}
+.nav{display:flex;justify-content:space-between;gap:12px;margin:32px 0 0;font-size:15px}
+footer{margin:48px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--sub)}
+.list{list-style:none;margin:20px 0 0;padding:0}
+.list li{border-bottom:1px solid var(--line)}
+.list a{display:block;padding:18px 0;text-decoration:none;color:var(--ink)}
+.list .d{font-weight:800;font-size:19px}
+.list .h{display:block;color:var(--sub);font-size:15px;margin-top:2px}
+@media (max-width:480px){body{font-size:16px}.mast h1{font-size:32px}.item h3{font-size:19px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="https://perceptrix.kr/">퍼셉트릭스</a><a href="/">지난 브리핑</a></header>
+
+<main>
+<section class="mast"><p class="kicker">☕ 아침 AI 브리핑</p><h1>12월 20일(일)</h1><p class="count">오늘의 소식 6건 · 활용 팁 3개</p>
+<ol class="toc" aria-label="오늘의 목록">
+<li><a href="#i1"><span class="n">①</span><span>ChatGPT, 이제 &#x27;보면서&#x27; 대화한다</span></a></li>
+<li><a href="#i2"><span class="n">②</span><span>앤트로픽, &#x27;AI 만드는 연구&#x27; 돕기 제한</span></a></li>
+<li><a href="#i3"><span class="n">③</span><span>MS 애저에 메타 AI 모델 3종</span></a></li>
+<li><a href="#i4"><span class="n">④</span><span>엔비디아, AI 칩 &#x27;어디로 가나&#x27; 감시 강화</span></a></li>
+<li><a href="#i5"><span class="n">⑤</span><span>특허 검색, 이제 일상 말로 묻는다</span></a></li>
+<li><a href="#i6"><span class="n">⑥</span><span>지자체 CCTV 영상, AI 학습에 쓴다</span></a></li>
+</ol></section>
+<h2>🌎 프론티어 AI</h2>
+<article class="item" id="i1"><h3><span class="n">①</span><span>ChatGPT, 이제 &#x27;보면서&#x27; 대화한다</span></h3><ul>
+<li>오픈AI가 새 음성 모델 &#x27;GPT-Live-1.2&#x27;를 공개(18일). 카메라나 휴대폰 화면을 보면서 동시에 듣고 말함</li>
+<li>가구 조립 단계 안내, 외국 메뉴·간판 번역, 낯선 앱이나 보험 서류 작성 도움 같은 일에 쓸 수 있음</li>
+<li>유료 요금제는 이 모델이 기본, 무료 이용자에게는 가벼운 &#x27;Quip&#x27; 버전이 기본으로 들어감</li>
+<li>음성 15종 추가(총 41종·11개 언어), 개발자용 API에는 한국어를 포함한 음성 10종 추가</li>
+</ul>
+<p class="so">👉 말로 설명하기 어려운 문제를 &#x27;보여 주며&#x27; 물어볼 수 있게 됐습니다. 카메라는 직접 켤 때만 작동합니다.</p>
+<p class="src">출처: 오픈AI 발표, 외신 종합</p></article>
+<article class="item" id="i2"><h3><span class="n">②</span><span>앤트로픽, &#x27;AI 만드는 연구&#x27; 돕기 제한</span></h3><ul>
+<li>다음 &#x27;오퍼스&#x27; 모델부터 대형 언어모델의 사전학습·구조·최적화 같은 연구 요청을 막기로(18일 발표)</li>
+<li>AI가 &#x27;더 적은 칩으로 더 강한 AI를 만드는 방법&#x27;을 찾아 퍼뜨리는 속도를 늦추려는 조치라고 설명</li>
+<li>막힌 요청은 화면에 표시되고 이전 모델로 넘어가 처리됨. 금융·추천·사기 탐지 등 다른 AI 작업은 대상이 아님</li>
+<li>회사 내부 연구용 모델에는 제한이 없어 외부 연구자들의 반발이 나옴</li>
+</ul>
+<p class="so">👉 일반 업무에는 영향이 거의 없습니다. 다만 AI 회사가 &#x27;어디까지 도울지&#x27; 스스로 선을 긋는 흐름이 커지고 있습니다.</p>
+<p class="src">출처: 앤트로픽 발표, 로이터</p></article>
+<article class="item" id="i3"><h3><span class="n">③</span><span>MS 애저에 메타 AI 모델 3종</span></h3><ul>
+<li>마이크로소프트가 메타의 &#x27;Muse&#x27; 모델 3종을 기업용 AI 플랫폼(애저 파운드리)에서 시범 제공(18일)</li>
+<li>긴 개발 작업용 &#x27;Wonder&#x27;, 일상 코딩·여러 단계 작업용 &#x27;Spark 1.3&#x27;, 문서 추출 같은 반복 작업용 &#x27;Ember 1.1&#x27;</li>
+<li>기업은 이미 쓰는 애저의 보안·권한 관리 안에서 바로 시험해 볼 수 있음</li>
+</ul>
+<p class="so">👉 비싼 모델은 계획을, 싼 모델은 반복 작업을 맡기는 &#x27;나눠 쓰기&#x27;로 AI 비용을 줄이는 방식이 퍼지고 있습니다.</p>
+<p class="src">출처: The Defiant, 외신 종합</p></article>
+<article class="item" id="i4"><h3><span class="n">④</span><span>엔비디아, AI 칩 &#x27;어디로 가나&#x27; 감시 강화</span></h3><ul>
+<li>미국의 새 수출 규제(중국의 원격 접속 차단)에 맞춰, 해외 AI 클라우드 업체에 위반 의심 사례를 직접 신고하도록 요구</li>
+<li>고객의 고객까지 누가 칩을 쓰는지 확인하고, 그 기록을 요청 시 넘기라는 내용(CNBC 18일 보도)</li>
+<li>업계에서는 확인 절차가 늘어 일부 칩 공급이 늦어질 수 있다는 전망이 나옴</li>
+</ul>
+<p class="so">👉 AI 칩 확보가 &#x27;돈&#x27;만이 아니라 &#x27;서류와 시간&#x27;의 문제가 되고 있습니다. GPU 임대·구매 계획은 여유 있게 잡으세요.</p>
+<p class="src">출처: CNBC, 엔비디아 발표, CASRAI</p></article>
+<h2>🇰🇷 국내</h2>
+<article class="item" id="i5"><h3><span class="n">⑤</span><span>특허 검색, 이제 일상 말로 묻는다</span></h3><ul>
+<li>지식재산처·과기정통부가 무료 특허검색 서비스 &#x27;키프리스(KIPRIS)&#x27;에 AI 기능을 18일부터 추가</li>
+<li>&quot;이런 아이디어 특허 있나요&quot;처럼 평소 말로 검색하고, 찾은 특허의 핵심을 AI가 요약</li>
+<li>내 기술 문서를 올리면 비슷한 특허를 찾아 줌. 학생·일반인·전문가 수준에 맞춰 설명</li>
+<li>시범 이용자 50명 조사에서 특허 찾는 시간이 평균 42분에서 13분으로 줄었음</li>
+</ul>
+<p class="so">👉 신제품·사업 아이디어가 이미 특허로 나와 있는지 무료로 먼저 확인해 볼 수 있습니다.</p>
+<p class="src">출처: 지식재산처·과기정통부, 전국뉴스</p></article>
+<article class="item" id="i6"><h3><span class="n">⑥</span><span>지자체 CCTV 영상, AI 학습에 쓴다</span></h3><ul>
+<li>과기정통부가 18일 규제샌드박스로 실증특례 5건을 지정</li>
+<li>지자체 CCTV 원본 영상을 AI 관제 학습에 쓰도록 허용(부산진구 등). 얼굴 등 개인 식별 금지, 분리된 망 운영이 조건</li>
+<li>재개발·재건축 주민총회의 전자투표·온라인 개최, 전자 통지도 시범 허용</li>
+</ul>
+<p class="so">👉 재난·안전 대응은 빨라지겠지만, 개인정보 보호 조건이 실제로 지켜지는지 지켜볼 필요가 있습니다.</p>
+<p class="src">출처: 과기정통부, 디지털포용뉴스</p></article>
+<section class="tips" aria-labelledby="tips-h"><h2 id="tips-h">🛠 오늘의 AI 활용 팁</h2><p class="note">스레드·X 이용자들이 공유한 방법을 쉽게 다시 정리했습니다.</p>
+<div class="tip"><b>서류 작성이 막히면 화면을 보여 주며 묻기</b><p>보험 청구서나 낯선 앱 설정처럼 말로 설명하기 어려운 일은 음성 대화 중 화면을 공유하고 &quot;지금 여기서 뭘 눌러야 해?&quot;라고 물어보세요. 비밀번호·주민번호가 보이는 화면은 공유하기 전에 가리세요.</p></div>
+<div class="tip"><b>AI에게 &#x27;확실하지 않은 부분&#x27;을 표시하게 하기</b><p>답을 받을 때 &quot;확실하지 않거나 추측한 부분은 [확인 필요]라고 따로 표시해 줘&quot;를 덧붙이면, 내가 직접 검증할 곳만 골라서 볼 수 있습니다.</p></div>
+<div class="tip"><b>결정 전에 &#x27;반대 입장&#x27;으로 검토시키기</b><p>기획안이나 구매 계획을 올리고 &quot;이걸 반대하는 사람 입장에서 약점 3가지만 짚어 줘&quot;라고 하면, 혼자서는 놓치기 쉬운 빈틈이 먼저 보입니다.</p></div>
+</section>
+<section class="sub" aria-labelledby="sub-h">
+<h2 id="sub-h">매일 아침 받아보기</h2>
+<p>매일 아침 7시, 실리콘밸리와 국내 최신 AI 뉴스 그리고 바로 써먹는 활용 팁을 카카오톡으로 보내 드립니다.</p>
+<a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a><p class="note" style="margin:12px 0 0">오픈채팅방에 들어오시면 매일 아침 7시에 브리핑이 도착합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
+</section>
+
+<nav class="nav" aria-label="다른 날 브리핑">
+<a href="/2026-12-19/">← 12월 19일(토)</a>
+<a href="/">전체 목록</a>
+</nav>
+</main>
+<footer>매일 아침 7시에 전하는 최신 AI 뉴스 · 퍼셉트릭스 Perceptrix · <a href="https://perceptrix.kr/">perceptrix.kr</a><br>
+뉴스는 공식 발표와 언론 보도를 바탕으로 요약했으며, 자세한 내용은 각 출처를 확인해 주세요.</footer>
+</div>
+</body>
+</html>
