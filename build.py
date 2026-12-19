@@ -114,7 +114,7 @@ FOOT = """<footer>매일 아침 AI 브리핑 · 퍼셉트릭스 Perceptrix · <a
 SUB = """<section class="sub" aria-labelledby="sub-h">
 <h2 id="sub-h">매일 아침 받아보기</h2>
 <p>평일 아침, 실리콘밸리와 국내 AI 소식 그리고 바로 써먹는 활용 팁을 카카오톡으로 보내 드립니다.</p>
-<a class="btn" href="/subscribe/">구독 신청하기</a>
+<a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a><p class="note" style="margin:12px 0 0">오픈채팅방에 들어오시면 평일 아침마다 브리핑이 도착합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
 </section>
 """
 
@@ -181,39 +181,17 @@ def build_index(all_data):
     (OUT / "index.html").write_text("\n".join(out), encoding="utf-8")
 
 def build_subscribe():
-    title = "아침 AI 브리핑 구독 신청 | 퍼셉트릭스"
-    desc = "평일 아침 AI 소식과 활용 팁을 카카오톡으로 받아 보세요."
+    title = "아침 AI 브리핑 구독 | 퍼셉트릭스"
+    desc = "평일 아침 AI 소식과 활용 팁을 카카오톡 오픈채팅방으로 받아 보세요."
     out = [head(title, desc, f"{SITE}/subscribe/")]
     out.append('''<main>
-<section class="mast"><p class="kicker">☕ 아침 AI 브리핑</p><h1>구독 신청</h1>
-<p class="count">평일 아침, 실리콘밸리와 국내 AI 소식 그리고 바로 써먹는 활용 팁을 카카오톡으로 보내 드립니다. 구독료는 없습니다.</p></section>
-<form class="form" id="sub" action="https://perceptrix.kr/contact.php" method="post" novalidate>
-<div class="hp" aria-hidden="true"><label>웹사이트<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<input type="hidden" name="t" id="t">
-<input type="hidden" name="신청_내용" value="아침 AI 브리핑 구독">
-<input type="hidden" name="유입" value="briefing">
-<label for="s-name">이름<input type="text" id="s-name" name="담당자" required autocomplete="name"></label>
-<label for="s-contact">카카오톡 받을 휴대폰 번호<input type="tel" id="s-contact" name="연락처" required autocomplete="tel" placeholder="010-0000-0000"></label>
-<label for="s-org">소속 (선택)<input type="text" id="s-org" name="기관명" autocomplete="organization" placeholder="회사·기관명, 없으면 비워 두세요"></label>
-<label class="agree" for="s-agree"><input type="checkbox" id="s-agree" name="동의" value="Y" required><span>브리핑 발송을 위한 개인정보(이름, 휴대폰 번호, 소속) 수집·이용에 동의합니다. 구독을 그만두시면 바로 지웁니다. <a href="https://perceptrix.kr/privacy.html">개인정보처리방침</a></span></label>
-<button class="btn" type="submit">구독 신청하기</button>
-<p class="msg" id="sub-msg" role="status" aria-live="polite"></p>
-</form>
+<section class="mast"><p class="kicker">☕ 아침 AI 브리핑</p><h1>카카오톡으로 매일 받기</h1>
+<p class="count">평일 아침, 실리콘밸리와 국내 AI 소식 그리고 바로 써먹는 활용 팁을 카카오톡 오픈채팅방으로 보내 드립니다. 구독료는 없고, 이름이나 전화번호를 따로 받지 않습니다.</p></section>
+<section class="sub" aria-labelledby="sub-h"><h2 id="sub-h">오픈채팅방 들어가기</h2>
+<p>아래 버튼을 누르면 카카오톡 오픈채팅방으로 이동합니다. 그만 받으시려면 방에서 나가시면 됩니다.</p>
+<a class="btn" href="https://open.kakao.com/o/gi7qi71i" target="_blank" rel="noopener">카카오톡으로 매일 받기</a></section>
 <nav class="nav"><a href="/">← 지난 브리핑 보기</a><span></span></nav>
-</main>
-<script>
-(function(){var f=document.getElementById('sub'),m=document.getElementById('sub-msg');document.getElementById('t').value=Date.now();
-f.addEventListener('submit',function(e){e.preventDefault();
-var n=f.elements['담당자'],c=f.elements['연락처'],a=f.elements['동의'],o=f.elements['기관명'];
-if(!n.value.trim()||!c.value.trim()){m.textContent='이름과 휴대폰 번호를 적어 주세요.';return;}
-if(!a.checked){m.textContent='개인정보 수집·이용에 동의해 주세요.';return;}
-if(!o.value.trim())o.value='개인';
-var b=f.querySelector('button');b.disabled=true;m.textContent='보내는 중입니다…';
-fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)})
-.then(function(){f.reset();m.textContent='신청이 접수됐습니다. 곧 카카오톡으로 안내해 드리겠습니다.';})
-.catch(function(){m.textContent='접수하지 못했습니다. 잠시 뒤 다시 시도하거나 010-5361-7200으로 문자 주세요.';})
-.finally(function(){b.disabled=false;});});})();
-</script>''')
+</main>''')
     out.append(FOOT)
     p = OUT / "subscribe" / "index.html"
     p.parent.mkdir(parents=True, exist_ok=True)
